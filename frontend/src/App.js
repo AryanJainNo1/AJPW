@@ -87,42 +87,59 @@ function App() {
 
       {/* About Section */}
       <section id="about" className="py-20 px-6 bg-gray-800/50">
-        <div className="container mx-auto max-w-4xl">
+        <div className="container mx-auto max-w-6xl">
           <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">About Me</h2>
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            <div>
-              <p className="text-gray-300 mb-6 leading-relaxed">
-                I'm a web developer and programmer with a passion for building AI-powered tools and innovative software. 
-                From leading IT at JPGS to developing projects like SanjeevaniGPT and ZenOS, I enjoy solving real-world 
-                problems with technology.
-              </p>
-              <p className="text-gray-300 mb-6 leading-relaxed">
-                My journey in technology spans from system-level programming to cutting-edge AI applications. 
-                I believe in creating solutions that not only work but make a meaningful impact on people's lives.
-              </p>
-              <div className="bg-blue-900/30 p-6 rounded-lg border border-blue-800">
-                <h3 className="text-lg font-semibold mb-2 text-blue-400">Fun Fact</h3>
-                <p className="text-gray-300">
-                  When I'm not coding, I love writing fantasy stories and exploring the world of dragons 🐉 - 
-                  it fuels my creativity and helps me think outside the box when solving technical challenges!
-                </p>
+          <div className="grid md:grid-cols-3 gap-12 items-center">
+            {/* Professional Photo */}
+            <div className="flex justify-center">
+              <div className="relative">
+                <img 
+                  src="https://images.unsplash.com/photo-1560250097-0b93528c311a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdHxlbnwwfHx8fDE3NTgzNDQxOTJ8MA&ixlib=rb-4.1.0&q=85"
+                  alt="Aryan Jain - Professional Photo"
+                  className="w-64 h-64 rounded-full object-cover border-4 border-blue-500 shadow-2xl"
+                />
+                <div className="absolute inset-0 rounded-full bg-gradient-to-tr from-blue-500/20 to-transparent"></div>
               </div>
             </div>
-            <div className="space-y-6">
-              <div className="bg-gray-800 p-6 rounded-lg">
-                <h3 className="text-xl font-semibold mb-4">Quick Stats</h3>
-                <div className="space-y-3">
-                  <div className="flex justify-between">
-                    <span className="text-gray-400">Projects Completed</span>
-                    <span className="text-blue-400 font-semibold">50+</span>
-                  </div>
-                  <div className="flex justify-between">
-                    <span className="text-gray-400">Years of Experience</span>
-                    <span className="text-blue-400 font-semibold">5+</span>
-                  </div>
-                  <div className="flex justify-between">
-                    <span className="text-gray-400">Technologies Mastered</span>
-                    <span className="text-blue-400 font-semibold">20+</span>
+            
+            {/* Content */}
+            <div className="md:col-span-2 space-y-6">
+              <div>
+                <p className="text-gray-300 mb-6 leading-relaxed text-lg">
+                  I'm a web developer and programmer with a passion for building AI-powered tools and innovative software. 
+                  From leading IT at JPGS to developing projects like SanjeevaniGPT and ZenOS, I enjoy solving real-world 
+                  problems with technology.
+                </p>
+                <p className="text-gray-300 mb-6 leading-relaxed">
+                  My journey in technology spans from system-level programming to cutting-edge AI applications. 
+                  I believe in creating solutions that not only work but make a meaningful impact on people's lives.
+                </p>
+              </div>
+              
+              <div className="grid md:grid-cols-2 gap-6">
+                <div className="bg-blue-900/30 p-6 rounded-lg border border-blue-800">
+                  <h3 className="text-lg font-semibold mb-2 text-blue-400">Fun Fact</h3>
+                  <p className="text-gray-300">
+                    When I'm not coding, I love writing fantasy stories and exploring the world of dragons 🐉 - 
+                    it fuels my creativity and helps me think outside the box when solving technical challenges!
+                  </p>
+                </div>
+                
+                <div className="bg-gray-800 p-6 rounded-lg">
+                  <h3 className="text-xl font-semibold mb-4">Quick Stats</h3>
+                  <div className="space-y-3">
+                    <div className="flex justify-between">
+                      <span className="text-gray-400">Projects Completed</span>
+                      <span className="text-blue-400 font-semibold">50+</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span className="text-gray-400">Years of Experience</span>
+                      <span className="text-blue-400 font-semibold">5+</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span className="text-gray-400">Technologies Mastered</span>
+                      <span className="text-blue-400 font-semibold">20+</span>
+                    </div>
                   </div>
                 </div>
               </div>
