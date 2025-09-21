@@ -94,7 +94,7 @@ function App() {
             <div className="flex justify-center">
               <div className="relative">
                 <img 
-                  src="https://images.unsplash.com/photo-1560250097-0b93528c311a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdHxlbnwwfHx8fDE3NTgzNDQxOTJ8MA&ixlib=rb-4.1.0&q=85"
+                  src="https://customer-assets.emergentagent.com/job_webdev-form/artifacts/v0ew2o8u_aryan-photo.jpg"
                   alt="Aryan Jain - Professional Photo"
                   className="w-64 h-64 rounded-full object-cover border-4 border-blue-500 shadow-2xl"
                 />
